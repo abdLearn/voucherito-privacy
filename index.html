@@ -1,216 +1,213 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidad — Voucherito</title>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de privacidad · Privacy policy — Voucherito</title>
+  <meta name="description" content="Cómo Voucherito trata tu información: tus gastos se quedan en tu teléfono. How Voucherito handles your information: your expenses stay on your phone.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --violet:      #4C1D95;
-      --violet-mid:  #7C3AED;
-      --violet-soft: #8B5CF6;
-      --violet-pale: #F5F3FF;
-      --body-text:   #374151;
-      --border:      #E5E7EB;
-      --white:       #FEFCFF;
+      --fondo: #F4EFE6; --texto: #1F3A2E; --suave: #4D5E55; --linea: #DDD5C6;
+      --acento: #E2725B; --caja: #EBE4D6;
     }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fondo: #14213D; --texto: #F5F1E8; --suave: #BFC5D2; --linea: #2A3A5E; --acento: #FCA311; --caja: #1B2A4C; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
-    body {
-      font-family: 'DM Sans', sans-serif;
-      background: var(--white);
-      color: #1C1033;
-      line-height: 1.75;
-    }
-
-    /* HEADER */
-    header {
-      background: var(--violet);
-      padding: 60px 24px 48px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    header::before {
-      content: '';
-      position: absolute; inset: 0;
-      background: radial-gradient(ellipse at 25% 60%, #7C3AED44 0%, transparent 55%),
-                  radial-gradient(ellipse at 80% 20%, #A78BFA22 0%, transparent 50%);
-    }
-    header .label {
-      display: inline-block;
-      background: rgba(255,255,255,0.12);
-      border: 1px solid rgba(255,255,255,0.18);
-      color: #DDD6FE;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      padding: 5px 14px;
-      border-radius: 100px;
-      margin-bottom: 18px;
-      position: relative;
-    }
-    header h1 {
-      font-family: 'DM Serif Display', serif;
-      font-size: clamp(36px, 6vw, 58px);
-      color: #fff;
-      position: relative;
-    }
-    header h1 span { color: #C4B5FD; }
-    header .date {
-      color: rgba(255,255,255,0.4);
-      font-size: 13px;
-      margin-top: 14px;
-      position: relative;
-    }
-
-    /* MAIN */
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 56px 24px 88px;
-    }
-
-    .block { margin-bottom: 48px; }
-    .block h2 {
-      font-family: 'DM Serif Display', serif;
-      font-size: 21px;
-      color: var(--violet);
-      margin-bottom: 14px;
-      padding-bottom: 11px;
-      border-bottom: 1.5px solid var(--border);
-    }
-    .block p {
-      font-size: 15px;
-      color: var(--body-text);
-      margin-bottom: 12px;
-      line-height: 1.8;
-    }
-    .block p:last-child { margin-bottom: 0; }
-    .block ul { list-style: none; padding: 0; margin: 10px 0 14px; }
-    .block ul li {
-      font-size: 15px;
-      color: var(--body-text);
-      padding: 7px 0 7px 24px;
-      position: relative;
-      line-height: 1.65;
-      border-bottom: 1px solid #F3F4F6;
-    }
-    .block ul li:last-child { border-bottom: none; }
-    .block ul li::before {
-      content: '';
-      position: absolute;
-      left: 0; top: 15px;
-      width: 7px; height: 7px;
-      border-radius: 50%;
-      background: var(--violet-soft);
-    }
-
-    .nota {
-      background: var(--violet-pale);
-      border-left: 3px solid var(--violet-soft);
-      border-radius: 0 6px 6px 0;
-      padding: 14px 18px;
-      margin: 16px 0;
-      font-size: 14px;
-      color: var(--violet);
-      font-style: italic;
-      line-height: 1.65;
-    }
-
-    a { color: var(--violet-soft); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    footer {
-      background: var(--violet);
-      color: rgba(255,255,255,0.4);
-      text-align: center;
-      padding: 32px 24px;
-      font-size: 13px;
-      line-height: 1.8;
-    }
-    footer strong { color: rgba(255,255,255,0.8); }
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--fondo); color: var(--texto); line-height: 1.7; font-size: 16px; }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 24px 64px; }
+    .idiomas { display: flex; gap: 8px; justify-content: flex-end; font-size: 14px; }
+    .idiomas a { color: var(--suave); text-decoration: none; padding: 4px 12px; border: 1px solid var(--linea); border-radius: 100px; }
+    .idiomas a:hover { color: var(--texto); border-color: var(--texto); }
+    .marca { font-weight: 600; letter-spacing: .02em; margin-top: 32px; }
+    h1 { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 500; font-size: clamp(34px, 7vw, 52px); line-height: 1.1; margin: 6px 0 10px; }
+    .fecha { color: var(--suave); font-size: 14px; }
+    h2 { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 500; font-size: 24px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--linea); }
+    p, li { color: var(--texto); }
+    p + p { margin-top: 10px; }
+    ul { padding-left: 22px; margin-top: 8px; }
+    li + li { margin-top: 4px; }
+    .resumen { background: var(--caja); border-radius: 16px; padding: 20px 22px; margin-top: 28px; }
+    .resumen strong { display: block; margin-bottom: 4px; }
+    a { color: var(--texto); }
+    .acento { color: var(--acento); font-weight: 600; }
+    .separador { margin: 72px 0 0; border: 0; border-top: 2px solid var(--linea); }
+    footer { color: var(--suave); font-size: 14px; margin-top: 48px; }
   </style>
 </head>
 <body>
-
-<header>
-  <div class="label">Política de Privacidad</div>
-  <h1>Voucher<span>ito</span></h1>
-  <p class="date">Última actualización: Mayo 2026</p>
-</header>
-
 <main>
+  <nav class="idiomas"><a href="#es">Español</a><a href="#en">English</a></nav>
 
-  <div class="block">
-    <h2>Introducción</h2>
-    <p>En Voucherito la privacidad de nuestros usuarios es una prioridad, no un trámite. Esta política explica de forma honesta y sencilla cómo tratamos la información que se genera al usar la aplicación, para que puedas usarla con total tranquilidad.</p>
-    <p>Creemos que una app confiable no tiene nada que ocultar. Por eso te explicamos con claridad qué hacemos con tus datos, para qué los usamos y cómo los protegemos. Si en algún momento algo cambia, serás el primero en saberlo.</p>
-  </div>
+  <!-- ===================================== ESPAÑOL ===================================== -->
+  <section id="es" lang="es">
+    <p class="marca">Voucherito</p>
+    <h1>Política de privacidad</h1>
+    <p class="fecha">Última actualización: 28 de noviembre de 2026 · Versión de la app 2.0</p>
 
-  <div class="block">
-    <h2>Tus datos se quedan en tu dispositivo</h2>
-    <p>Todo lo que registras en Voucherito — tus vouchers, imágenes y tu historial — vive únicamente en tu celular. No tenemos acceso a esa información y no la enviamos a ningún lado. Tú decides qué hacer con ella: consultarla, exportarla o borrarla cuando quieras, sin depender de ninguna cuenta ni conexión a internet.</p>
-    <p>Tus transacciones son tuyas. Los montos que cobras o pagas, los nombres de tus clientes y los códigos de tus operaciones nunca salen de tu dispositivo. Eso es una garantía de diseño de la aplicación.</p>
-  </div>
+    <div class="resumen">
+      <strong>En 30 segundos</strong>
+      <ul>
+        <li>Tus gastos, ingresos y préstamos <span class="acento">se quedan en tu teléfono</span>. No hay cuenta ni servidor que los reciba.</li>
+        <li>No te pedimos claves bancarias ni nos conectamos a tu banco.</li>
+        <li>Leer notificaciones de pago es <strong style="display:inline">opcional</strong> y se procesa solo en tu teléfono.</li>
+        <li>La app usa internet solo para actualizar cómo lee los pagos y, más adelante, para mostrar anuncios de Google.</li>
+        <li>No vendemos ni compartimos tus datos.</li>
+      </ul>
+    </div>
 
-  <div class="block">
-    <h2>Permiso de cámara</h2>
-    <p>Voucherito necesita acceso a tu cámara para hacer lo que mejor sabe: escanear vouchers. Ese es el único uso que le damos a este permiso. Las fotos que toma la app se guardan de forma privada en tu celular y no se comparten con nadie.</p>
-    <p>Si en algún momento decides quitarle ese permiso desde la configuración de tu dispositivo, la app respetará tu decisión y seguirá funcionando para el resto de sus funciones.</p>
-  </div>
+    <h2>Qué guarda la app y dónde</h2>
+    <p>Voucherito guarda lo que registras: montos, fecha, categoría, comercio, con qué pagaste, notas, préstamos, tu límite mensual, tus ajustes y, si los añades, fotos de comprobantes. Todo se almacena en el área privada de la app en tu teléfono, a la que otras apps no pueden acceder.</p>
+    <p>No necesitas crear una cuenta. No tenemos servidores que reciban ni guarden tu información, así que no podemos verla.</p>
 
-  <div class="block">
-    <h2>Cómo mejoramos el reconocimiento de vouchers</h2>
-    <p>Voucherito aprende a reconocer los distintos tipos de vouchers para identificarlos de forma automática. Para mejorar esa precisión, la app puede analizar ciertas características visuales de las imágenes, como los colores predominantes, el tamaño del comprobante y los patrones de formato que lo componen.</p>
-    <p>Esta información no tiene nada que ver con el contenido de tus transacciones. No incluye montos, nombres ni ningún dato que te identifique a ti o a tus operaciones. Lo que se analiza es únicamente cómo luce visualmente un tipo de voucher, no lo que dice adentro.</p>
-    <div class="nota">Piénsalo así: es como decir que un comprobante tiene el logo arriba, una franja de color morado y los números en el centro — sin mencionar en ningún momento cuánto dice ese número ni a quién pertenece.</div>
-  </div>
+    <h2>Lectura de notificaciones de pago (opcional)</h2>
+    <p>Si lo activas, Voucherito puede anotar tus gastos e ingresos automáticamente leyendo las notificaciones que te envían tus apps de pago y bancos (por ejemplo, “Realizaste un consumo de S/ 12.80”).</p>
+    <ul>
+      <li><strong style="display:inline">Solo si das el permiso</strong> en los ajustes de Android. Puedes quitarlo cuando quieras; la app sigue funcionando sin él.</li>
+      <li>Solo se procesan notificaciones de apps de pago y bancos reconocidos. Los mensajes de chat, correos y demás notificaciones se ignoran y no se guardan.</li>
+      <li>De cada notificación de pago se extraen el monto, el comercio y si es gasto o ingreso. El texto se guarda junto al movimiento, en tu teléfono, para que puedas revisarlo.</li>
+      <li>Si una notificación de una app de pago no se entiende, se guarda en un registro local en tu teléfono (con los códigos de operación ocultos) para mejorar la lectura. Ese registro <strong style="display:inline">no se envía</strong> a ningún sitio.</li>
+      <li>Todo el procesamiento ocurre en tu teléfono. Nada de esto sale del dispositivo.</li>
+    </ul>
 
-  <div class="block">
-    <h2>Cuenta de usuario y comunicaciones</h2>
-    <p>Por ahora, Voucherito no requiere que crees ninguna cuenta para usarla. Puedes aprovechar todas sus funciones sin necesidad de registrarte ni compartir tu correo electrónico.</p>
-    <p>En el futuro, es posible que ofrezcamos funciones opcionales que requieran un registro, como guardar tu historial en la nube o recibir novedades y beneficios exclusivos de la app. Si eso ocurre, el registro será completamente voluntario, te explicaremos con claridad para qué se usa tu correo y siempre podrás cancelarlo cuando quieras. Nunca recibirás comunicaciones sin haberlo solicitado.</p>
-  </div>
+    <h2>Escanear y compartir comprobantes</h2>
+    <p>Para escanear, la app usa el escáner de documentos que Google incluye en Android: es ese escáner el que abre la cámara, por eso Voucherito no te pide permiso de cámara. El texto del comprobante se lee en tu propio teléfono. Si compartes una captura con Voucherito, se lee de la misma forma.</p>
+    <p>Las fotos de comprobantes se guardan en el área privada de la app. Para que el escáner funcione bien, Google puede recibir información general de uso (por ejemplo, el modelo de tu teléfono), pero nunca tus fotos ni lo que dicen.</p>
 
-  <div class="block">
+    <h2>Dictado por voz</h2>
+    <p>Si tocas el micrófono, se usa el servicio de dictado de tu teléfono (por ejemplo, el de Google). Ese servicio procesa el audio según su propia política; Voucherito solo recibe el texto resultante (por ejemplo, “15 menú”). La app no pide permiso de micrófono ni graba audio.</p>
+
+    <h2>Uso de internet</h2>
+    <ul>
+      <li><strong style="display:inline">Actualizar la lectura de pagos:</strong> de vez en cuando la app descarga desde nuestra página web una lista pública que le enseña a entender las notificaciones de nuevas apps y bancos. Es solo una descarga: no se envía ningún dato tuyo. Como al visitar cualquier página web, el sitio puede ver la dirección de internet de tu conexión.</li>
+      <li><strong style="display:inline">Anuncios:</strong> ver la sección siguiente.</li>
+    </ul>
+
     <h2>Anuncios</h2>
-    <p>Voucherito puede mostrar publicidad a través de Google AdMob. Esto permite que la app sea gratuita para todos los usuarios. Google, como proveedor de esta publicidad, puede usar información general del dispositivo — no relacionada con tus transacciones — para mostrarte anuncios relevantes. Puedes conocer más sobre cómo Google maneja esta información en <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
-  </div>
+    <p>Voucherito es gratis y puede mostrar anuncios de Google. Para elegir qué anuncios mostrar, Google puede usar información general de tu teléfono, como el identificador de anuncios de Android, el modelo y la dirección de internet de tu conexión, según la <a href="https://policies.google.com/privacy">política de privacidad de Google</a> y <a href="https://policies.google.com/technologies/ads">cómo usa Google la información en anuncios</a>. Tus gastos e ingresos nunca se comparten con Google ni con nadie.</p>
+    <p>Puedes restablecer o eliminar ese identificador en los ajustes de tu teléfono (Privacidad → Anuncios).</p>
 
-  <div class="block">
-    <h2>Cómo eliminar tu información</h2>
-    <p>Tienes el control total sobre lo que guardas en la app. Puedes eliminar cualquier voucher de tu historial en cualquier momento desde la propia aplicación. Si deseas borrar todo de una sola vez, puedes hacerlo desinstalando la app o accediendo a Configuración → Aplicaciones → Voucherito → Borrar datos en tu dispositivo.</p>
-    <p>En cualquiera de los dos casos, toda tu información se elimina de forma definitiva. No hay copias guardadas en otro lugar.</p>
-  </div>
+    <h2>Notificaciones que te envía la app</h2>
+    <p>Voucherito puede enviarte un recordatorio por la noche si ese día no anotaste nada, y avisos cuando te acercas o pasas tus límites. Se generan en tu teléfono y puedes desactivarlos en Ajustes de la app o de Android.</p>
 
-  <div class="block">
+    <h2>Copias de seguridad y exportación</h2>
+    <p>Puedes crear una copia de seguridad o exportar tus movimientos a Excel. Estos archivos los creas tú y los guardas donde elijas (por ejemplo, Descargas o tu Google Drive). Quien tenga el archivo podrá ver su contenido, así que guárdalo en un lugar seguro. La copia no incluye las fotos. La copia automática del teléfono está desactivada para esta app.</p>
+
+    <h2>Lo que no hacemos</h2>
+    <ul>
+      <li>No vendemos, alquilamos ni compartimos tus datos financieros.</li>
+      <li>No pedimos usuarios ni contraseñas de bancos o billeteras.</li>
+      <li>No nos conectamos a tu cuenta bancaria.</li>
+      <li>No creamos perfiles con tus gastos.</li>
+    </ul>
+
+    <h2>Sin relación con bancos ni entidades financieras</h2>
+    <p>Voucherito es una app independiente. No está afiliada, patrocinada ni respaldada por ningún banco, billetera digital ni entidad financiera.</p>
+
+    <h2>Menores de edad</h2>
+    <p>Voucherito no está dirigida a menores de 13 años y no recoge a sabiendas información de ellos.</p>
+
+    <h2>Cómo borrar tus datos</h2>
+    <p>Puedes borrar cualquier movimiento o préstamo desde la app. Para borrarlo todo, desinstala la app o ve a Ajustes del teléfono → Aplicaciones → Voucherito → Almacenamiento → Borrar datos. Como no hay copias en servidores, el borrado es definitivo (salvo las copias de seguridad que tú hayas guardado).</p>
+
     <h2>Seguridad</h2>
-    <p>Nos importa que tu información esté protegida. Voucherito almacena los datos en el área privada de la aplicación, que no es accesible para otras apps instaladas en tu dispositivo. Además, aplicamos medidas técnicas para proteger el código de la aplicación contra accesos no autorizados.</p>
-    <p>Te recomendamos también mantener el sistema operativo de tu celular actualizado y proteger tu dispositivo con contraseña o huella digital, como buena práctica general de seguridad.</p>
-  </div>
+    <p>Los datos se guardan en el almacenamiento privado de la app. Te recomendamos proteger tu teléfono con bloqueo de pantalla y mantenerlo actualizado.</p>
 
-  <div class="block">
-    <h2>Actualizaciones de esta política</h2>
-    <p>Voucherito es una aplicación que seguirá creciendo. Si en el futuro incorporamos funciones nuevas que impliquen algún cambio en cómo manejamos la información, actualizaremos esta política y te avisaremos dentro de la propia app antes de que entre en vigencia. Siempre tendrás la oportunidad de leer los cambios y decidir si deseas continuar.</p>
-    <p>La fecha al inicio de este documento indica cuándo fue actualizada por última vez. Puedes volver a consultarla cuando quieras.</p>
-  </div>
+    <h2>Cambios en esta política</h2>
+    <p>Si cambia cómo tratamos la información, actualizaremos esta página y la fecha de arriba. Si el cambio es importante, también lo indicaremos en la ficha de la app.</p>
 
-  <div class="block">
     <h2>Contacto</h2>
-    <p>Si tienes alguna pregunta sobre esta política o sobre cómo manejamos tu información, puedes escribirnos y te responderemos con gusto.</p>
-    <p>Correo electrónico: <a href="mailto:adbielvaldiviaandres@gmail.com">adbielvaldiviaandres@gmail.com</a></p>
-  </div>
+    <p>Preguntas sobre privacidad: <a href="mailto:support@adblearn.com">support@adblearn.com</a></p>
+  </section>
 
+  <hr class="separador">
+
+  <!-- ===================================== ENGLISH ===================================== -->
+  <section id="en" lang="en">
+    <p class="marca">Voucherito</p>
+    <h1>Privacy policy</h1>
+    <p class="fecha">Last updated: November 28, 2026 · App version 2.0</p>
+
+    <div class="resumen">
+      <strong>In 30 seconds</strong>
+      <ul>
+        <li>Your expenses, income and loans <span class="acento">stay on your phone</span>. There is no account and no server that receives them.</li>
+        <li>We never ask for bank passwords or connect to your bank.</li>
+        <li>Reading payment notifications is <strong style="display:inline">optional</strong> and is processed only on your phone.</li>
+        <li>The app only uses the internet to update how it reads payments and, later on, to show Google ads.</li>
+        <li>We do not sell or share your data.</li>
+      </ul>
+    </div>
+
+    <h2>What the app stores and where</h2>
+    <p>Voucherito stores what you record: amounts, date, category, place, what you paid with, notes, loans, your monthly limit, your settings and, if you add them, receipt photos. Everything is kept in the app's private storage on your phone, which other apps cannot access.</p>
+    <p>You don't need an account. We have no servers that receive or keep your information, so we cannot see it.</p>
+
+    <h2>Reading payment notifications (optional)</h2>
+    <p>If you turn it on, Voucherito can log your expenses and income automatically by reading notifications from your payment and banking apps (for example, “You paid $12.80 at…”).</p>
+    <ul>
+      <li><strong style="display:inline">Only if you grant access</strong> in Android settings. You can revoke it at any time; the app keeps working without it.</li>
+      <li>Only notifications from recognized payment and banking apps are processed. Chat messages, emails and other notifications are ignored and not stored.</li>
+      <li>From each payment notification the app extracts the amount, the place and whether it is an expense or income. The text is saved with the entry, on your phone, so you can review it.</li>
+      <li>If a payment notification can't be understood, it is saved to a local log on your phone (with operation codes hidden) to improve reading. That log is <strong style="display:inline">never sent</strong> anywhere.</li>
+      <li>All processing happens on your phone. None of it leaves the device.</li>
+    </ul>
+
+    <h2>Scanning and sharing receipts</h2>
+    <p>To scan, the app uses the document scanner Google includes in Android: that scanner opens the camera, which is why Voucherito does not ask for camera permission. Receipt text is read on your own phone. If you share a screenshot with Voucherito, it is read the same way.</p>
+    <p>Receipt photos are stored in the app's private storage. To keep the scanner working well, Google may receive general usage information (such as your phone model), but never your photos or what they say.</p>
+
+    <h2>Voice typing</h2>
+    <p>If you tap the microphone, your phone's voice typing service is used (for example, Google's). That service processes the audio under its own policy; Voucherito only receives the resulting text (for example, “15 lunch”). The app does not request microphone permission or record audio.</p>
+
+    <h2>Internet use</h2>
+    <ul>
+      <li><strong style="display:inline">Updating how payments are read:</strong> from time to time the app downloads a public list from our website that teaches it to understand notifications from new apps and banks. It is a download only: none of your data is sent. As with visiting any website, the site can see your connection's internet address.</li>
+      <li><strong style="display:inline">Ads:</strong> see the next section.</li>
+    </ul>
+
+    <h2>Ads</h2>
+    <p>Voucherito is free and may show Google ads. To choose which ads to show, Google may use general information about your phone, such as Android's advertising identifier, the model and your connection's internet address, under <a href="https://policies.google.com/privacy">Google's privacy policy</a> and <a href="https://policies.google.com/technologies/ads">how Google uses information in ads</a>. Your expenses and income are never shared with Google or anyone else.</p>
+    <p>You can reset or delete that identifier in your phone's settings (Privacy → Ads).</p>
+
+    <h2>Notifications the app sends you</h2>
+    <p>Voucherito may send you an evening reminder if you logged nothing that day, and alerts when you approach or exceed your limits. They are generated on your phone and can be turned off in the app's or Android's settings.</p>
+
+    <h2>Backups and export</h2>
+    <p>You can create a backup or export your entries to Excel. You create these files and save them wherever you choose (for example, Downloads or your Google Drive). Anyone with the file can read it, so keep it somewhere safe. Backups do not include photos. The phone's automatic backup is turned off for this app.</p>
+
+    <h2>What we don't do</h2>
+    <ul>
+      <li>We don't sell, rent or share your financial data.</li>
+      <li>We don't ask for bank or wallet usernames or passwords.</li>
+      <li>We don't connect to your bank account.</li>
+      <li>We don't build profiles from your spending.</li>
+    </ul>
+
+    <h2>No relation to banks or financial institutions</h2>
+    <p>Voucherito is an independent app. It is not affiliated with, sponsored or endorsed by any bank, digital wallet or financial institution.</p>
+
+    <h2>Children</h2>
+    <p>Voucherito is not directed to children under 13 and does not knowingly collect their information.</p>
+
+    <h2>How to delete your data</h2>
+    <p>You can delete any entry or loan in the app. To delete everything, uninstall the app or go to your phone's Settings → Apps → Voucherito → Storage → Clear data. Since there are no copies on servers, deletion is permanent (except for any backups you saved yourself).</p>
+
+    <h2>Security</h2>
+    <p>Data is stored in the app's private storage. We recommend protecting your phone with a screen lock and keeping it up to date.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If the way we handle information changes, we will update this page and the date above. If the change is significant, we will also mention it in the app's store listing.</p>
+
+    <h2>Contact</h2>
+    <p>Privacy questions: <a href="mailto:support@adblearn.com">support@adblearn.com</a></p>
+  </section>
+
+  <footer>Voucherito · Tus datos son tuyos · Your data is yours</footer>
 </main>
-
-<footer>
-  <strong>Voucherito</strong><br>
-  Tu información es tuya y solo tuya.<br>
-  <span style="font-size: 12px; display: block; margin-top: 6px;">Mayo 2026 &nbsp;·&nbsp; Esta política puede actualizarse. Siempre te avisaremos antes.</span>
-</footer>
-
 </body>
 </html>
