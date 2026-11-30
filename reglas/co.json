@@ -1,0 +1,145 @@
+{
+  "pais": "CO",
+  "version": 1,
+  "moneda": "COP",
+  "simbolos": {
+    "COP": "COP",
+    "$": "COP"
+  },
+  "fuentes": [
+    {
+      "paquete": "com.nequi.MobileApp",
+      "fuente": "nequi"
+    },
+    {
+      "paquete": "com.davivienda.daviplataapp",
+      "fuente": "daviplata"
+    },
+    {
+      "paquete": "com.bancodebogota.bancamovil",
+      "fuente": "banco de bogotá"
+    },
+    {
+      "paquete": "com.nu.production",
+      "fuente": "nu"
+    },
+    {
+      "paquete": "com.mercadopago.wallet",
+      "fuente": "mercado pago"
+    }
+  ],
+  "monto": "(?:COP\\s*\\$?|\\$)\\s*([0-9]{1,3}(?:[.,][0-9]{3})+(?:[.,][0-9]{1,2})?|[0-9]+(?:[.,][0-9]{1,2})?)",
+  "ingreso": [
+    "te envió",
+    "te envio",
+    "te transfirió",
+    "te transfirio",
+    "te transfirieron",
+    "recibiste",
+    "has recibido",
+    "te depositaron",
+    "abono",
+    "ingresó a tu cuenta",
+    "ingreso a tu cuenta",
+    "te pagó",
+    "te pago ",
+    "te enviaron",
+    "recibimos tu"
+  ],
+  "gasto": [
+    "consumo",
+    "compra",
+    "pagaste",
+    "has pagado",
+    "enviaste",
+    "has enviado",
+    "transferiste",
+    "has transferido",
+    "realizaste un pago",
+    "pago realizado",
+    "pago aprobado",
+    "compra aprobada",
+    "cargo",
+    "retiro",
+    "debitamos",
+    "se debitó",
+    "se debito",
+    "débito",
+    "gastaste"
+  ],
+  "ignorar": [
+    "promo",
+    "sorteo",
+    "descuento",
+    "cashback",
+    "gana ",
+    "participa",
+    "rechazad",
+    "no se pudo",
+    "fallid",
+    "límite",
+    "limite",
+    "vence",
+    "recuerda",
+    "programado",
+    "¿",
+    "?",
+    "aplican",
+    "t&c",
+    "términos",
+    "terminos",
+    "condiciones",
+    "hazlo",
+    "recibe ",
+    "de vuelta",
+    "devolvemos",
+    "todavía",
+    "todavia",
+    "que no se te pase",
+    "recarga aquí",
+    "recarga aqui",
+    "aprovecha",
+    "oferta",
+    "solo hoy",
+    "gratis",
+    "premio",
+    "regalo",
+    "beneficio",
+    "exclusiv",
+    "no te lo pierdas",
+    "descubre",
+    "invita",
+    "puedes ganar",
+    "ganador",
+    "cupón",
+    "cupon",
+    "%"
+  ],
+  "comercioIngreso": [
+    "^(?:[^!¡.\\n]*[!¡]\\s*)?([^!¡.\\n]{2,40}?)\\s+te\\s+(?:envi[óo]|transfiri[óo]|pag[óo])",
+    "\\bde\\s+([A-ZÁÉÍÓÚÑ][^.,\\n]{1,40}?)(?:\\.|,|$)"
+  ],
+  "comercioGasto": [
+    "\\ben\\s+([^.\\n]{2,40}?)(?:\\.|,|\\s+el\\s|\\s+con\\s|$)",
+    "\\ba\\s+([A-ZÁÉÍÓÚÑ][^.,\\n]{1,40}?)(?:\\.|,|$)"
+  ],
+  "redactar": "(seguridad|c[óo]d(?:igo|\\.)?|clave|token|otp|code|pin|passcode)([^0-9]{0,15})[0-9]{3,}",
+  "plantillas": [],
+  "canalesIgnorar": [
+    "promo",
+    "marketing",
+    "publicidad",
+    "oferta",
+    "offer",
+    "campaign",
+    "campana",
+    "campaña",
+    "news",
+    "novedad",
+    "comercial",
+    "beneficio",
+    "marketing",
+    "promotion",
+    "offers"
+  ]
+}

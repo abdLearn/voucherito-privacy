@@ -1,0 +1,32 @@
+{
+  "packs": [
+    {
+      "archivo": "pe.json",
+      "version": 2
+    },
+    {
+      "archivo": "ar.json",
+      "version": 1
+    },
+    {
+      "archivo": "cl.json",
+      "version": 1
+    },
+    {
+      "archivo": "co.json",
+      "version": 1
+    },
+    {
+      "archivo": "es.json",
+      "version": 1
+    },
+    {
+      "archivo": "global.json",
+      "version": 1
+    },
+    {
+      "archivo": "mx.json",
+      "version": 1
+    }
+  ]
+}
