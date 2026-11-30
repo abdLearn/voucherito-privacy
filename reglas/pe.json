@@ -1,6 +1,6 @@
 {
   "pais": "PE",
-  "version": 2,
+  "version": 3,
   "fuentes": [
     {
       "paquete": "com.bcp.innovacxion.yapeapp",
@@ -51,7 +51,7 @@
       "fuente": "pichincha"
     }
   ],
-  "monto": "(?:S/\\.?|PEN)\\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\\.[0-9]{1,2})?|[0-9]+(?:\\.[0-9]{1,2})?)",
+  "monto": "(?:S/\\.?|PEN)\\s*([0-9]{1,3}(?:,[0-9]{3})+(?:\\.[0-9]{1,2})?|[0-9]+(?:\\.[0-9]{1,2})?)",
   "ingreso": [
     "te envió",
     "te envio",
